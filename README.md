@@ -60,8 +60,3 @@ Aplicación de escritorio para redimensionar imágenes de forma rápida y sencil
 **César Alejandro Velázquez Pineda** – [@Alherian1](https://github.com/Alherian1)
 
 ````
-
----
-
-¿Le cambias algo o lo subimos así? Cuando confirmes te digo los comandos exactos para crear el repo y subirlo. 🚀
-````
